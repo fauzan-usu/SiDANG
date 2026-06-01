@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SiDANG — Sistem Informasi Sidang Akademik USU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.31.0/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Role Switcher (Demo) -->
+  <div class="role-bar">
+    <span>Mode tampilan:</span>
+    <button class="role-btn active" onclick="setRole('mahasiswa')">👤 Mahasiswa</button>
+    <button class="role-btn" onclick="setRole('dosen')">🎓 Dosen</button>
+    <button class="role-btn" onclick="setRole('admin')">⚙️ Admin</button>
+    <span class="role-bar-note">Demo — ganti role untuk melihat tampilan berbeda</span>
+  </div>
+
+  <!-- Top Navigation -->
+  <nav class="topnav">
+    <div class="logo">
+      <i class="ti ti-school"></i>
+      SiDANG
+      <span class="logo-badge">USU</span>
+    </div>
+    <div class="nav-tabs" id="navTabs"></div>
+    <div class="user-pill">
+      <div class="avatar" id="userAvatar">FM</div>
+      <div>
+        <div class="user-name" id="userName">Fauzan Maulana</div>
+        <div class="user-role" id="userRole">Mahasiswa S2</div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Layout -->
+  <div class="layout">
+    <aside class="sidebar" id="sidebarEl"></aside>
+    <main class="content" id="contentEl"></main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/pages-mahasiswa.js"></script>
+  <script src="js/pages-dosen.js"></script>
+  <script src="js/pages-admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
